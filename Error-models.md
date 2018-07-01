@@ -1,4 +1,4 @@
-# Badread error models
+## Table of contents
 
   * [File format](#file-format)
   * [How they are used](#how-they-are-used)
