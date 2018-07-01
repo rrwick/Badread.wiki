@@ -1,9 +1,11 @@
-This page illustrates read glitches using dotplots. The dotplots comparing a sequence in Badread before glitches are added on the x axis and after glitches (but before sequencing errors) on the y axis.
-
 Glitches are controlled by three parameters (as a comma-delimited list of numbers):
-* glitch rate: how often glitches occur
-* glitch size: how much random sequence is added to the read
-* glitch skip: how much read sequence is lost
+* rate: how often glitches occur (spacing between glitches is controlled by a [geometric distribution](https://en.wikipedia.org/wiki/Geometric_distribution) where rate is the _p_ parameter)
+* size: how much random sequence is added to the read
+* skip: how much read sequence is lost
+
+This page illustrates read glitches using dotplots. The dotplots compare:
+* x axis: a 10 kbp sequence in Badread before glitches are added
+* y axis: the sequence after glitches (but before sequencing errors)
 
 
 ## Rate
