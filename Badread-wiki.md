@@ -1,0 +1,1 @@
+The Badread wiki contains some more information about Badread that I put here so it didn't clutter up the README.
