@@ -1,5 +1,5 @@
 Glitches are controlled by three parameters (as a comma-delimited list of numbers):
-* rate: how often glitches occur (spacing between glitches is controlled by a [geometric distribution](https://en.wikipedia.org/wiki/Geometric_distribution) where rate is the _p_ parameter)
+* rate: how often glitches occur
 * size: how much random sequence is added to the read
 * skip: how much read sequence is lost
 
