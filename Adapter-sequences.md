@@ -1,0 +1,19 @@
+Nanopore ligation adapters (Badread's default):
+```
+--start_adapter_seq AATGTACTTCGTTCAGTTACGTATTGCT --end_adapter_seq GCAATACGTAACTGAACGAAGT
+```
+
+Barcoded Nanopore ligation adapters:
+```
+--start_adapter_seq AATGTACTTCGTTCAGTTACGTATTGCTAAGGTTAACACAAAGACACCGACAACTTTCTTCAGCACCT --end_adapter_seq AGGTGCTGAAGAAAGTTGTCGGTGTCTTTGTGTTAACCTTAGCAATACGTAACTGAACGAAGT
+```
+
+Nanopore rapid adapter:
+```
+--start_adapter_seq GTTTTCGCATTTATCGTGAAACGCTTTCGCGTTTTTCGTGCGCCGCTTCA --end_adapter_seq ""
+```
+
+Barcoded Nanopore rapid adapter:
+```
+--start_adapter_seq AATGTACTTCGTTCAGTTACGGCTTGGGTGTTTAACCAAGAAAGTTGTCGGTGTCTTTGTGGTTTTCGCATTTATCGTGAAACGCTTTCGCGTTTTTCGTGCGCCGCTTCA --end_adapter_seq ""
+```
