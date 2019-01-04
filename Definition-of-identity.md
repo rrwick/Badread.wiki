@@ -6,6 +6,8 @@ Badread defines identity the same way as BLAST does: the number of matching base
 Original sequence:  ACGACTCAGCAGACG-GACTAGCTT
 ```
 
+You can read more on Heng Li's excellent blog post: [On the definition of sequence identity](https://lh3.github.io/2018/11/25/on-the-definition-of-sequence-identity).
+
 Since DNA has only a 4 letter alphabet, two completely random sequences can typically align with >50% identity. As an example, here are two random sequences aligned to each other which match in 32 places over 59 alignment positions, giving an identity of 54%:
 ```
 AAT-CGGCGCGTCCCGCGTTTCGGAAATTGA-C-ACTCTGACG-GTT---AGCACAG--
