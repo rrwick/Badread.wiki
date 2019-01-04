@@ -1,1 +1,1 @@
-The Badread wiki contains some more information about Badread that I put here so it didn't clutter up the README.
+The Badread wiki contains some pages with more information about Badread that I put here so they didn't clutter up the README.
