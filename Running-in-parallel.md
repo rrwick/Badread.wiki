@@ -1,6 +1,6 @@
 Badread is not intrinsically parallel – each instance will only use one thread. However, since each generated read is independent, you can simply run multiple instances and combine their output.
 
-Here's a Bash loop that will accomplish this. Just set the `target_bases` and `processes` variables, and modify the `badread simulate` command as needed:
+Here's a Bash loop that will accomplish this. Just set the `total_bases` and `processes` variables, and modify the `badread simulate` command as needed:
 ```bash
 total_bases=500000000
 processes=8
