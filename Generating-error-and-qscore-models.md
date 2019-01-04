@@ -1,8 +1,8 @@
 Badread comes with two error/qscore models: one that I built with Oxford Nanopore reads (MinION, R9.4 flowcell) and one that I built with PacBio reads (PacBio RS II, CLR). If you'd like to build your own model, keep reading!
 
 Requirements:
-* Long reads (at least a Gbp would be good).
-* A high quality reference FASTA. Ideally this is a high quality FASTA of the same genome as the reads came from. Illumina-polished genomes are probably best.
+* Long reads (at least a Gbp would be good)
+* A high quality reference FASTA (ideally a high-quality Illumina-polished assembly of the same genome as the reads came from)
 * [minimap2](https://github.com/lh3/minimap2) (my favourite long read aligner).
 
 First, you must align your long reads to your reference. Make sure to use minimap2's `-c` option so it includes the CIGAR string in the output:
