@@ -2,7 +2,7 @@ Badread comes with two error/qscore models: one that I built with Oxford Nanopor
 
 Requirements:
 * Long reads (at least a Gbp would be good)
-* A high quality reference FASTA (ideally a high-quality Illumina-polished assembly of the same genome as the reads came from)
+* A high-quality reference FASTA (ideally an Illumina-polished assembly of the same genome as the reads came from)
 * [minimap2](https://github.com/lh3/minimap2) (my favourite long read aligner).
 
 First, you must align your long reads to your reference. Make sure to use minimap2's `-c` option so it includes the CIGAR string in the output:
