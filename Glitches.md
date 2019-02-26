@@ -1,9 +1,9 @@
-Glitches are controlled by three parameters (as a comma-delimited list of numbers):
+Glitches are controlled by three parameters, given as a comma-delimited list of numbers:
 * rate: how often glitches occur
-* size: how much random sequence is added to the read
-* skip: how much read sequence is lost
+* size: how much random sequence is added at a glitch site
+* skip: how much read sequence is lost at a glitch site
 
-This page illustrates read glitches using dotplots. The dotplots compare:
+This page illustrates read glitches using [dotplots](https://en.wikipedia.org/wiki/Dot_plot_(bioinformatics)). The dotplots compare:
 * x axis: a 10 kbp sequence in Badread before glitches are added
 * y axis: the sequence after glitches (but before sequencing errors)
 
@@ -23,7 +23,7 @@ The three dotplots above show 10 kbp reads where the glitch rate is varied. You 
 | --- | --- | --- |
 | <img src="https://github.com/rrwick/Badread/raw/master/images/glitch_dotplots/1000-100-0.png" width="200" /> | <img src="https://github.com/rrwick/Badread/raw/master/images/glitch_dotplots/1000-0-100.png" width="200" /> | <img src="https://github.com/rrwick/Badread/raw/master/images/glitch_dotplots/1000-100-100.png" width="200" /> |
 
-These dotplots show the effect of the size and skip parameters. The first has a size of 100 and a skip of 0. This means that each glitch adds random sequence but loses no real sequence, resulting in a longer glitched sequence. The second is the opposite, a size of 0 and a skip of 100, where the glitched sequence is shorter than the original. The third has size and skip both equal to 100, so the glitched sequence should on average be the same length as the original.
+These dotplots show the effect of the size and skip parameters. The first has a size of 100 and a skip of 0. This means that each glitch adds random sequence but loses no real sequence, resulting in a longer glitched sequence. The second is the opposite, a size of 0 and a skip of 100, making the glitched sequence shorter than the original. The third has size and skip both equal to 100, so the glitched sequence should on average be the same length as the original.
 
 
 ## Default setting and no glitches
