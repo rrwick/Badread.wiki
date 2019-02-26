@@ -29,3 +29,5 @@ CCCACACACCACACCCACACCACACCCACACACCACACACACCACACCCACACACCCACACCACACCACA
 TTCATAATTAATTTTTTATATATATATTATATTATAATATTAATTTATATTATAAAAATAATATTTATTA
 ...
 ```
+
+If you want to be explicit, you can include `circular=false` in the headers for linear sequences. But Badread assumes linearity by default, so you can just leave it out (as shown with the eukaryote example's chromosomes).
