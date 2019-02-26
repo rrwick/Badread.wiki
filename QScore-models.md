@@ -28,9 +28,9 @@ This line says that there were 119,428,314 qscores examined in the training data
 
 ...and so on.
 
-The remaining lines of the file describe the qscore distribution around particular types of sequence alignment, as described by CIGAR strings.
+The remaining lines of the file describe the qscore distribution around particular types of sequence alignment, as described by [CIGAR strings](http://samtools.github.io/hts-specs/SAMv1.pdf).
 
-As an example, consider this long read and the corresponding DNA fragment it came from:
+As an example, consider this long read and the error-free DNA fragment the read came from:
 ```
 Read:              ATTACTGCTCGTTCGATTACATATTGCTTCGGCTGCGGCTCAGCCGCCACGTGGGTCTAGCGATTAACA
 Original fragment: ATTGCACTACTTCGTTCAGTTACGTATTGCTTCGGCTGCGGCTCCGCCGCCAGCGGATTGGTGTCCATGGCGTTAACA
@@ -89,13 +89,11 @@ Here I show two different kinds of plots to illustrate the qscore models. The fi
 * `====X====`: a mismatch: the base in the central position is incorrect.
   * E.g. the `T` in `ACGATGACG` where the actual sequence is `ACGACGACG` (the `T` is an error and should be `C`).
 
-The second kind of plot is read identity as predicted by qscore vs real read identity. This gives a measure of how much you can use the qscores to estimate a read's accuracy. I get the predicted identity by [averaging the probability of error at each position](https://gigabaseorgigabyte.wordpress.com/2017/06/26/averaging-basecall-quality-scores-the-right-way/). Again, this is a bit tricky when in comes to deletions in reads, because deleted bases don't have qscores, so we rely on neighbouring qscores to indicate deletions.
+The second kind of plot is read identity as predicted by qscore vs real read identity. This gives a measure of how much you can use the qscores to estimate a read's accuracy. I get the predicted identity by [averaging the probability of error at each position](https://gigabaseorgigabyte.wordpress.com/2017/06/26/averaging-basecall-quality-scores-the-right-way/). Again, this is a bit tricky when it comes to deletions in reads, because deleted bases don't have qscores, so we rely on neighbouring qscores to indicate deletions.
 
 
 
 ### Nanopore model
-
-These plots show the qscore distribution for a few select CIGARs. Specifically, each shows the qscore distribution for the base in the centre of the CIGAR. The mean qscore for each is indicated with a vertical line:
 
 <table>
     <tr>
@@ -122,7 +120,7 @@ These plots show the qscore distribution for a few select CIGARs. Specifically, 
     <tr>
         <td>
             <img align="right" src="https://github.com/rrwick/Badread/raw/master/images/qscore_models/pacbio_distributions.png" alt="PacBio qscore model" width="500">
-            The trends for the PacBio qscore model are largely the same as those for the Nanopore model (the 9-mer match has the highest mean qscore and the mismatch CIGAR has the lowest) but the shapes of each distributions is quite different. Interestingly, PacBio qscores only go up to 15 wheras the Nanopore qscores go up to 28.
+            The trends for the PacBio qscore model are largely the same as those for the Nanopore model (the 9-mer match has the highest mean qscore and the mismatch CIGAR has the lowest) but the shape of each distribution is quite different. Interestingly, PacBio qscores only go up to 15 wheras the Nanopore qscores go up to 28.
         </td>
     </tr>
 </table>
@@ -139,7 +137,7 @@ These plots show the qscore distribution for a few select CIGARs. Specifically, 
 
 ### Random model
 
-If you run Badread with `--qscore_model random`, it will assign a random qscore to each base from a uniform distribution of 1–20. This model is _not_ included as a file in this directory (it is hard-coded into Badread), but for the sake of illustration, I generated a model from Badread's random qscore reads and used it to generate these plots:
+If you run Badread with `--qscore_model random`, it will assign a random qscore to each base from a uniform distribution of 1–20. This model is _not_ included as a file (it is hard-coded into Badread), but for the sake of illustration, I generated a model from Badread's random qscore reads and used it to generate these plots:
 
 <table>
     <tr>
@@ -178,7 +176,7 @@ To contrast with the random qscore model, Badread also has a hard-coded ideal mo
     <tr>
         <td>
             <img align="right" src="https://github.com/rrwick/Badread/raw/master/images/qscore_models/ideal_identity_scatter.png" alt="Ideal qscore identity" width="350">
-            I also tried to tune the scores such that the qscore-predicted identity matched the actual read identity. The relationship isn't perfect, but it's a lot better than the other qscore models.
+            I also tried to tune the scores such that the qscore-predicted identity matches the actual read identity. The relationship isn't perfect, but it's a lot better than the other qscore models.
         </td>
     </tr>
 </table>
