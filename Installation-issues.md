@@ -26,3 +26,24 @@ python3 -m pip install git+https://github.com/rrwick/Badread.git
 ### Installing pip
 
 If none of the above work for you, you probably don't have pip installed at all. Check out this page for instructions on installing it: [pip.pypa.io/en/stable/installing/](https://pip.pypa.io/en/stable/installing/).
+
+
+
+
+## GCC issues
+
+Badread requires the [Edlib](https://github.com/Martinsos/edlib/tree/master/bindings/python) package, which will be installed by pip when you install Badread. This process involves compiling C++ code, so your computer will need to have GCC (or an equivalent). If you are seeing an error like `error: command 'gcc' failed with exit status 1`, then read on.
+
+
+### Installing GCC on Ubuntu
+
+If you are using Ubuntu (or a closely related Linux distribution), then you can use the [apt package manager](https://wiki.debian.org/Apt) to get things set up:
+```
+sudo apt install build-essential
+```
+
+
+
+### Installing GCC on MacOS
+
+If you are using a Mac, then the standard way to get your compiler up and running is to install [Xcode](https://developer.apple.com/xcode/features/) and its [command line tools](https://stackoverflow.com/questions/9329243/xcode-install-command-line-tools). This should give you a working `gcc` command.
