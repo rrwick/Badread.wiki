@@ -32,7 +32,7 @@ If none of the above work for you, you probably don't have pip installed at all.
 
 ## GCC issues
 
-Badread requires the [Edlib](https://github.com/Martinsos/edlib/tree/master/bindings/python) package, which will be installed by pip when you install Badread. This process involves compiling C++ code, so your computer will need to have GCC (or an equivalent). If you are seeing an error like `error: command 'gcc' failed with exit status 1`, then read on.
+Badread requires the [Edlib](https://github.com/Martinsos/edlib/tree/master/bindings/python) package, which will be installed by pip when you install Badread. This process involves compiling C++ code, so your computer will need to have [GCC](https://gcc.gnu.org/) or an equivalent compiler. If you are seeing an error like `error: command 'gcc' failed with exit status 1`, then read on.
 
 
 ### Installing GCC on Ubuntu
