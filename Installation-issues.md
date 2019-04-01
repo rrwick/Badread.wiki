@@ -44,7 +44,7 @@ sudo apt install build-essential
 
 If you are using CentOS (or a closely related distribution), then this command should do the trick:
 ```
-sudo yum group install "Development Tools"
+sudo yum groupinstall "Development Tools"
 ```
 
 
