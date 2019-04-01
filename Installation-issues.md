@@ -35,13 +35,17 @@ If none of the above work for you, you probably don't have pip installed at all.
 Badread requires the [Edlib](https://github.com/Martinsos/edlib/tree/master/bindings/python) package, which will be installed by pip when you install Badread. This process involves compiling C++ code, so your computer will need to have [GCC](https://gcc.gnu.org/) or an equivalent compiler. If you are seeing an error like `error: command 'gcc' failed with exit status 1`, then read on.
 
 
-### Installing GCC on Ubuntu
+### Installing GCC on Linux
 
-If you are using Ubuntu (or a closely related Linux distribution), then you can use the [apt package manager](https://wiki.debian.org/Apt) to get things set up:
+If you are using Ubuntu (or a closely related distribution), then you can use the [apt package manager](https://wiki.debian.org/Apt) to get things set up:
 ```
 sudo apt install build-essential
 ```
 
+If you are using CentOS (or a closely related distribution), then this command should do the trick:
+```
+sudo yum group install "Development Tools"
+```
 
 
 ### Installing GCC on MacOS
