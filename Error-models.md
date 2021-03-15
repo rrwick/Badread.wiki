@@ -55,14 +55,14 @@ This stochastic approach has two delibrate consequences:
 
 Here is a violin plot of the first eight alternatives for each k-mer in the Nanopore model. Each distribution contains 16384 points, and the dot shows an interesting k-mer: TCCCCCA.
 
-<p align="center"><img src="https://github.com/rrwick/Badread/raw/master/images/error_models/nanopore.png" alt="Nanopore error model" width="60%"></p>
+<p align="center"><img src="https://github.com/rrwick/Badread/raw/main/images/error_models/nanopore.png" alt="Nanopore error model" width="60%"></p>
 
 TCCCCCA is a particular bad k-mer, as it has only a 7.4% chance of being correct. Its first alternative (TCCCCA, deletion of a C) is much more likely at 63.7%. However, from the distribution you can see that other k-mers have almost a 90% chance of being correct. This illustrates the problem of systematic error in Nanopore reads – it is better at sequencing some k-mers than others. Homopolymers (like in TCCCCCA) are a particular issue.
 
 
 ### PacBio model
 
-<p align="center"><img src="https://github.com/rrwick/Badread/raw/master/images/error_models/pacbio.png" alt="PacBio error model" width="60%"></p>
+<p align="center"><img src="https://github.com/rrwick/Badread/raw/main/images/error_models/pacbio.png" alt="PacBio error model" width="60%"></p>
 
 The PacBio model has smaller distributions. Most importantly, the correct k-mer distribution does not extend as low and the alternative k-mer distributions don't extend as high. PacBio sequencing also struggles with homopolymers (you can see that TCCCCCA still performs relatively poorly), but not as much as Nanopore.
 
@@ -73,6 +73,6 @@ This error model is closer to being random: where errors occur irrespective of t
 
 Badread does _not_ contain a model file for random errors – it's not necessary, as Badread can easily produce random errors without a probabilistic model. But for the sake of comparison, I used Badread's random-error reads to generate an error model so I could make a plot like those above.
 
-<p align="center"><img src="https://github.com/rrwick/Badread/raw/master/images/error_models/random.png" alt="Random error model" width="60%"></p>
+<p align="center"><img src="https://github.com/rrwick/Badread/raw/main/images/error_models/random.png" alt="Random error model" width="60%"></p>
 
 Here, all k-mers (even a homopolymer like TCCCCCA) have about the same probability of being correct. This is an ideal situation for assembly, as no systematic errors will creep into the final consensus sequence.
