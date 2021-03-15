@@ -98,7 +98,7 @@ The second kind of plot is read identity as predicted by qscore vs real read ide
 <table>
     <tr>
         <td>
-            <img align="right" src="https://github.com/rrwick/Badread/raw/master/images/qscore_models/nanopore_distributions.png" alt="Nanopore qscore model" width="500">
+            <img align="right" src="https://github.com/rrwick/Badread/raw/main/images/qscore_models/nanopore_distributions.png" alt="Nanopore qscore model" width="500">
             As you would expect, the 9-mer match (top-left) has the highest mean (indicated with a vertical line) of all CIGARs shown in this plot. The match next to the deletion (top-right) is a bit lower, showing that deletions do affect neighbouring base qscores. The insertion and mismatch CIGARs (bottom row) have the lowest qscores.
         </td>
     </tr>
@@ -107,7 +107,7 @@ The second kind of plot is read identity as predicted by qscore vs real read ide
 <table>
     <tr>
         <td>
-            <img align="right" src="https://github.com/rrwick/Badread/raw/master/images/qscore_models/nanopore_identity_scatter.png" alt="Nanopore qscore identity" width="350">
+            <img align="right" src="https://github.com/rrwick/Badread/raw/main/images/qscore_models/nanopore_identity_scatter.png" alt="Nanopore qscore identity" width="350">
             You can see that the Nanopore qscore model is a perfectly good <em>relative</em> measure of read identity (lower average qscores indicate lower identity reads and vice versa) but not a very good <em>absolute</em> measure. In general, the identity estimated by the qscores is overly optimistic.
         </td>
     </tr>
@@ -119,7 +119,7 @@ The second kind of plot is read identity as predicted by qscore vs real read ide
 <table>
     <tr>
         <td>
-            <img align="right" src="https://github.com/rrwick/Badread/raw/master/images/qscore_models/pacbio_distributions.png" alt="PacBio qscore model" width="500">
+            <img align="right" src="https://github.com/rrwick/Badread/raw/main/images/qscore_models/pacbio_distributions.png" alt="PacBio qscore model" width="500">
             The trends for the PacBio qscore model are largely the same as those for the Nanopore model (the 9-mer match has the highest mean qscore and the mismatch CIGAR has the lowest) but the shape of each distribution is quite different. Interestingly, PacBio qscores only go up to 15 wheras the Nanopore qscores go up to 28.
         </td>
     </tr>
@@ -128,7 +128,7 @@ The second kind of plot is read identity as predicted by qscore vs real read ide
 <table>
     <tr>
         <td>
-            <img align="right" src="https://github.com/rrwick/Badread/raw/master/images/qscore_models/pacbio_identity_scatter.png" alt="PacBio qscore identity" width="350">
+            <img align="right" src="https://github.com/rrwick/Badread/raw/main/images/qscore_models/pacbio_identity_scatter.png" alt="PacBio qscore identity" width="350">
             This plot looks quite similar to corresponding one for the Nanopore model: good relative measure of read identity but poor absolute measure. The qscore overestimates identity for bad reads and underestimates for good reads.
         </td>
     </tr>
@@ -142,7 +142,7 @@ If you run Badread with `--qscore_model random`, it will assign a random qscore 
 <table>
     <tr>
         <td>
-            <img align="right" src="https://github.com/rrwick/Badread/raw/master/images/qscore_models/random_distributions.png" alt="Random qscore model" width="500">
+            <img align="right" src="https://github.com/rrwick/Badread/raw/main/images/qscore_models/random_distributions.png" alt="Random qscore model" width="500">
             As you can see, with the random qscore model, all bases look the same, regardless of their CIGAR. The qscores therefore tell us nothing about the quality of a base and are essentially useless.
         </td>
     </tr>
@@ -151,7 +151,7 @@ If you run Badread with `--qscore_model random`, it will assign a random qscore 
 <table>
     <tr>
         <td>
-            <img align="right" src="https://github.com/rrwick/Badread/raw/master/images/qscore_models/random_identity_scatter.png" alt="Random qscore identity" width="350">
+            <img align="right" src="https://github.com/rrwick/Badread/raw/main/images/qscore_models/random_identity_scatter.png" alt="Random qscore identity" width="350">
             This uselessness is also reflected in the actual identity vs predicted identity plot. The qscores give no information about a read's identity.
         </td>
     </tr>
@@ -166,7 +166,7 @@ To contrast with the random qscore model, Badread also has a hard-coded ideal mo
 <table>
     <tr>
         <td>
-            <img align="right" src="https://github.com/rrwick/Badread/raw/master/images/qscore_models/ideal_distributions.png" alt="Ideal qscore model" width="500">
+            <img align="right" src="https://github.com/rrwick/Badread/raw/main/images/qscore_models/ideal_distributions.png" alt="Ideal qscore model" width="500">
             This model is unrealistically informative and represents what qscores would tell us in an ideal world. In the Nanopore/PacBio models, a high qscore means that a base is <em>likely</em> to be good, but bad bases sometimes get high qscores too. In this model, a high qscore nearly guarantees that the base is good.
         </td>
     </tr>
@@ -175,7 +175,7 @@ To contrast with the random qscore model, Badread also has a hard-coded ideal mo
 <table>
     <tr>
         <td>
-            <img align="right" src="https://github.com/rrwick/Badread/raw/master/images/qscore_models/ideal_identity_scatter.png" alt="Ideal qscore identity" width="350">
+            <img align="right" src="https://github.com/rrwick/Badread/raw/main/images/qscore_models/ideal_identity_scatter.png" alt="Ideal qscore identity" width="350">
             I also tried to tune the scores such that the qscore-predicted identity matches the actual read identity. The relationship isn't perfect, but it's a lot better than the other qscore models.
         </td>
     </tr>
