@@ -108,7 +108,7 @@ The second kind of plot is read identity as predicted by qscore vs real read ide
     <tr>
         <td>
             <img align="right" src="https://github.com/rrwick/Badread/raw/main/images/qscore_models/nanopore_identity_scatter.png" alt="Nanopore qscore identity" width="350">
-            You can see that the Nanopore qscore model is a perfectly good <em>relative</em> measure of read identity (lower average qscores indicate lower identity reads and vice versa) but not a very good <em>absolute</em> measure. In general, the identity estimated by the qscores is overly optimistic.
+            You can see that the Nanopore qscore model is an excellent <em>relative</em> measure of read identity (lower average qscores indicate lower identity reads and vice versa) but not a very good <em>absolute</em> measure. In general, the identity estimated by the qscores is overly optimistic.
         </td>
     </tr>
 </table>
