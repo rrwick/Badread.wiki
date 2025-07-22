@@ -1,4 +1,4 @@
-Badread comes with two error/qscore models: one that I built with Oxford Nanopore reads (MinION, R9.4 flowcell) and one that I built with PacBio reads (PacBio RS II, CLR). If you'd like to build your own model, keep reading!
+Badread comes with a few error/qscore models built from PacBio and ONT reads. If you'd like to build your own model, keep reading!
 
 Requirements:
 * Long reads (at least a Gbp would be good)
