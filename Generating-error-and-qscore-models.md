@@ -3,7 +3,7 @@ Badread comes with a few error/qscore models built from PacBio and ONT reads. If
 Requirements:
 * Long reads (at least a Gbp would be good)
 * A high-quality reference FASTA (ideally an Illumina-polished assembly of the same genome as the reads came from)
-* [minimap2](https://github.com/lh3/minimap2) (my favourite long read aligner).
+* [minimap2](https://github.com/lh3/minimap2)
 
 First, you must align your long reads to your reference. Make sure to use minimap2's `-c` option so it includes the CIGAR string in the output:
 ```
